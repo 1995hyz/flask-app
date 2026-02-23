@@ -1,0 +1,12 @@
+# Docker build context exclusions
+.git
+.gitignore
+README.md
+*.pyc
+__pycache__
+.pytest_cache
+.coverage
+.env
+.venv
+venv/
+*.log
