@@ -1,0 +1,23 @@
+# Ignore unnecessary files during Docker build
+.git
+.gitignore
+README.md
+*.md
+.DS_Store
+.env
+.venv
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
