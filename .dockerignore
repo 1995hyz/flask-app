@@ -1,0 +1,54 @@
+# Git files
+.git
+.gitignore
+.gitmodules
+.gitattributes
+
+# Python cache
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info
+dist
+build
+.eggs
+.pytest_cache
+.mypy_cache
+.tox
+.coverage
+htmlcov
+
+# Virtual environments
+venv
+.venv
+env
+ENV
+
+# IDE and editor files
+.vscode
+.idea
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Documentation
+*.md
+README*
+LICENSE
+CHANGELOG
+
+# Docker files
+Dockerfile*
+.dockerignore
+docker-compose.yml
+
+# CI/CD
+.github
+.gitlab-ci.yml
+.travis.yml
+Jenkinsfile
