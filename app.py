@@ -1,3 +1,4 @@
+import os
 from flask import Flask, render_template, jsonify
 
 app = Flask(__name__)
@@ -15,4 +16,6 @@ def about():
     return '<h1>About Page</h1><p>This is a simple Flask application.</p>'
 
 if __name__ == '__main__':
-    app.run(debug=True, host='0.0.0.0', port=5000)
+    port = int(os.getenv('PORT', '5000'))
+    debug = os.getenv('DEBUG', 'False').lower() in ('true', '1', 't')
+    app.run(debug=debug, host='0.0.0.0', port=port)
